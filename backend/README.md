@@ -1,7 +1,7 @@
 # PHONE X Backend
 
-**Student name:** YOUR NAME HERE  <!-- write your own name -->
-**Module:** WAMD, ENSTA, TD-TP 3
+**Student name:** BENABED FAROUK
+**Module:** WAMD , TP 3
 
 ## Application description
 
