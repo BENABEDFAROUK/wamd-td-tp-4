@@ -1,0 +1,406 @@
+[
+ {
+  "name": "iPhone 13 Pro",
+  "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display.",
+  "price": 105000,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+  "stock": 56,
+  "brand": "Apple",
+  "oldPrice": 117000,
+  "rating": 4,
+  "reviews": 374,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/3.webp"
+  ]
+ },
+ {
+  "name": "S1",
+  "description": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance.",
+  "price": 16900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
+  "stock": 50,
+  "brand": "Vivo",
+  "oldPrice": 18900,
+  "rating": 3.5,
+  "reviews": 352,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/3.webp"
+  ]
+ },
+ {
+  "name": "iPhone 5s",
+  "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release.",
+  "price": 7900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
+  "stock": 25,
+  "brand": "Apple",
+  "oldPrice": 9100,
+  "rating": 3,
+  "reviews": 203,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/3.webp"
+  ]
+ },
+ {
+  "name": "X",
+  "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display.",
+  "price": 15900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp",
+  "stock": 12,
+  "brand": "Realme",
+  "oldPrice": 17200,
+  "rating": 3.5,
+  "reviews": 284,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/3.webp"
+  ]
+ },
+ {
+  "name": "F19 Pro+",
+  "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities.",
+  "price": 27500,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp",
+  "stock": 78,
+  "brand": "Oppo",
+  "oldPrice": 30900,
+  "rating": 3.5,
+  "reviews": 386,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/3.webp"
+  ]
+ },
+ {
+  "name": "Galaxy S7",
+  "description": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features.",
+  "price": 15900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+  "stock": 67,
+  "brand": "Samsung",
+  "oldPrice": 17700,
+  "rating": 3.5,
+  "reviews": 416,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/3.webp"
+  ]
+ },
+ {
+  "name": "A57",
+  "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features.",
+  "price": 24900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+  "stock": 19,
+  "brand": "Oppo",
+  "rating": 4,
+  "reviews": 182,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/3.webp"
+  ]
+ },
+ {
+  "name": "iPhone X",
+  "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance.",
+  "price": 29900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+  "stock": 37,
+  "brand": "Apple",
+  "oldPrice": 33500,
+  "rating": 2.5,
+  "reviews": 363,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/3.webp"
+  ]
+ },
+ {
+  "name": "X21",
+  "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology.",
+  "price": 14500,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp",
+  "stock": 7,
+  "brand": "Vivo",
+  "oldPrice": 16500,
+  "rating": 4.5,
+  "reviews": 279,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/3.webp"
+  ]
+ },
+ {
+  "name": "V9",
+  "description": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies.",
+  "price": 12500,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
+  "stock": 82,
+  "brand": "Vivo",
+  "oldPrice": 14300,
+  "rating": 3.5,
+  "reviews": 384,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/3.webp"
+  ]
+ },
+ {
+  "name": "K1",
+  "description": "The Oppo K1 series offers a range of smartphones with various features and specifications.",
+  "price": 17900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
+  "stock": 55,
+  "brand": "Oppo",
+  "oldPrice": 19900,
+  "rating": 4.5,
+  "reviews": 465,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/3.webp"
+  ]
+ },
+ {
+  "name": "Galaxy S8",
+  "description": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience.",
+  "price": 24900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp",
+  "stock": 0,
+  "brand": "Samsung",
+  "oldPrice": 27900,
+  "rating": 4.5,
+  "reviews": 162,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/3.webp"
+  ]
+ },
+ {
+  "name": "XT",
+  "description": "The Realme XT is a feature-rich smartphone with a focus on camera technology.",
+  "price": 19900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp",
+  "stock": 80,
+  "brand": "Realme",
+  "oldPrice": 22500,
+  "rating": 4.5,
+  "reviews": 24,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/3.webp"
+  ]
+ },
+ {
+  "name": "C35",
+  "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use.",
+  "price": 24500,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+  "stock": 48,
+  "brand": "Realme",
+  "oldPrice": 27500,
+  "rating": 4,
+  "reviews": 125,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/3.webp"
+  ]
+ },
+ {
+  "name": "Galaxy S10",
+  "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance.",
+  "price": 34900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+  "stock": 19,
+  "brand": "Samsung",
+  "rating": 3,
+  "reviews": 140,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/3.webp"
+  ]
+ },
+ {
+  "name": "iPhone 6",
+  "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance.",
+  "price": 12900,
+  "category": "Phones",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
+  "stock": 60,
+  "brand": "Apple",
+  "oldPrice": 13900,
+  "rating": 3.5,
+  "reviews": 329,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/3.webp"
+  ]
+ },
+ {
+  "name": "MacBook Pro 14-inch",
+  "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning.",
+  "price": 249000,
+  "category": "Laptops",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+  "stock": 24,
+  "brand": "Apple",
+  "rating": 3.5,
+  "reviews": 352,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
+  ]
+ },
+ {
+  "name": "XPS 13 9300",
+  "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for.",
+  "price": 189000,
+  "category": "Laptops",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+  "stock": 74,
+  "brand": "Dell",
+  "oldPrice": 211000,
+  "rating": 2.5,
+  "reviews": 466,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/3.webp"
+  ]
+ },
+ {
+  "name": "Zenbook Pro Duo",
+  "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative.",
+  "price": 389000,
+  "category": "Laptops",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
+  "stock": 45,
+  "brand": "Asus",
+  "oldPrice": 441000,
+  "rating": 4,
+  "reviews": 49,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
+  ]
+ },
+ {
+  "name": "MateBook X Pro",
+  "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+  "price": 215000,
+  "category": "Laptops",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp",
+  "stock": 75,
+  "brand": "Huawei",
+  "oldPrice": 237000,
+  "rating": 5,
+  "reviews": 359,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/3.webp"
+  ]
+ },
+ {
+  "name": "Yoga 920",
+  "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and.",
+  "price": 115000,
+  "category": "Laptops",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+  "stock": 40,
+  "brand": "Lenovo",
+  "oldPrice": 122400,
+  "rating": 3,
+  "reviews": 248,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/3.webp"
+  ]
+ },
+ {
+  "name": "Galaxy Tab A",
+  "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet.",
+  "price": 21900,
+  "category": "Tablets",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
+  "stock": 92,
+  "brand": "Samsung",
+  "oldPrice": 24500,
+  "rating": 3.5,
+  "reviews": 82,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/3.webp"
+  ]
+ },
+ {
+  "name": "iPad mini (2021)",
+  "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple.",
+  "price": 69000,
+  "category": "Tablets",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+  "stock": 47,
+  "brand": "Apple",
+  "rating": 3,
+  "reviews": 270,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/3.webp"
+  ]
+ },
+ {
+  "name": "Galaxy Tab S8+",
+  "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung.",
+  "price": 115000,
+  "category": "Tablets",
+  "imageUrl": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+  "stock": 62,
+  "brand": "Samsung",
+  "oldPrice": 131000,
+  "rating": 4.5,
+  "reviews": 411,
+  "images": [
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/3.webp"
+  ]
+ }
+]
